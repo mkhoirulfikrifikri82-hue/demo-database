@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyRepublic — Promo Desember &amp; Layanan WiFi Fiber</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-base: #09090c;
+      --accent-purple: #7c3aed;
+      --accent-violet: #a855f7;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-base);
+      color: #f4f4f5;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .glass-card {
+      background: linear-gradient(180deg, rgba(24, 24, 30, 0.94) 0%, rgba(14, 14, 19, 0.98) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 18px 42px -24px rgba(0, 0, 0, 0.85);
+    }
+
+    .glass-showcase {
+      background: radial-gradient(circle at top right, rgba(124, 58, 237, 0.24), transparent 60%),
+                  linear-gradient(160deg, rgba(28, 26, 40, 0.96) 0%, rgba(13, 13, 18, 0.99) 100%);
+      border: 1px solid rgba(168, 85, 247, 0.28);
+      box-shadow: 0 24px 60px -28px rgba(124, 58, 237, 0.45);
+    }
+
+    .tilt-stage {
+      perspective: 1100px;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), border-color 280ms ease;
+      will-change: transform;
+    }
+
+    @media (hover: none), (prefers-reduced-motion: reduce) {
+      .tilt-card {
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+
+    .ambient-orb {
+      animation: ambientDrift 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes ambientDrift {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(24px, -16px, 0) scale(1.06); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ambient-orb { animation: none; }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#09090c] text-zinc-100 antialiased selection:bg-violet-600/40 selection:text-white">
+  <!-- Header Navigasi -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-[#09090c]/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+      <a href="#" class="flex items-center gap-3">
+        <span class="inline-flex h-10 items-center rounded-xl bg-white px-3 shadow-sm">
+          <img
+            id="brandLogoHeader"
+            src="logo-myrepublic.png"
+            alt="Logo MyRepublic"
+            class="h-6 w-auto object-contain"
+            onerror="handleLogoError(this, 'brandLogoFallback')"
+          />
+          <span id="brandLogoFallback" class="hidden font-display text-sm font-extrabold tracking-tight text-zinc-950">
+            MyRepublic
+          </span>
+        </span>
+        <div class="leading-tight">
+          <div class="font-display text-sm font-bold text-white sm:text-base">MyRepublic</div>
+          <div class="text-[11px] font-medium text-zinc-400">Official Sales • Serang &amp; Cilegon</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-sm font-medium text-zinc-300 md:flex">
+        <a href="#paket-hemat" class="transition hover:text-white">Paket Hemat</a>
+        <a href="#paket-reguler" class="transition hover:text-white">Internet Only</a>
+        <a href="#advisor" class="transition hover:text-white">Advisor</a>
+        <a href="#perbandingan" class="transition hover:text-white">Perbandingan</a>
+      </nav>
+
+      <a
+        href="#pesan"
+        class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#7C3AED] to-[#A855F7] px-4 py-2 text-xs font-bold text-white shadow-lg shadow-violet-950/50 transition hover:brightness-110 sm:text-sm"
+      >
+        <span>Cek Coverage</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero & Profil Sales Permanen -->
+    <section id="tentang-saya" class="relative overflow-hidden border-b border-white/10">
+      <div class="ambient-orb pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-violet-600/20 blur-3xl"></div>
+      <div class="ambient-orb pointer-events-none absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-indigo-500/15 blur-3xl"></div>
+
+      <div class="relative mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
+        <div class="grid items-center gap-8 lg:grid-cols-12">
+          <!-- Kolom Kiri: Headline & Nilai Utama -->
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-violet-500/10 px-3.5 py-1 text-xs font-semibold text-violet-200">
+              <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+              <span>Promo Spesial Desember • Gratis Instalasi</span>
+            </div>
+
+            <h1 class="mt-4 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl lg:leading-[1.12]">
+              Internet Fiber Simetris yang Stabil &amp; Terukur.
+            </h1>
+
+            <p class="mt-3 max-w-2xl text-sm leading-relaxed text-zinc-300 sm:text-base">
+              Layanan pemasaran resmi <strong class="text-white">MyRepublic</strong> untuk rumah, WFH, gaming, dan usaha di area
+              <strong class="text-white">Serang, Cilegon &amp; seluruh Banten</strong>. Harga transparan, perbandingan paket jelas, dan pendampingan langsung hingga WiFi aktif.
+            </p>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a
+                href="#pesan"
+                class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#7C3AED] to-[#A855F7] px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-violet-950/50 transition hover:brightness-110"
+              >
+                <span>Cek Coverage GPS Sekarang</span>
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M5 12h14m-7-7 7 7-7 7" />
+                </svg>
+              </a>
+              <a
+                href="#paket-hemat"
+                class="inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/[0.04] px-5 py-2.5 text-sm font-semibold text-white transition hover:border-violet-400/50 hover:bg-violet-500/10"
+              >
+                <span>Lihat Pricelist</span>
+              </a>
+            </div>
+
+            <div class="mt-7 grid grid-cols-3 gap-3 border-t border-white/10 pt-5">
+              <div class="rounded-xl border border-white/5 bg-white/[0.02] p-3">
+                <div class="font-display text-base font-bold text-white sm:text-lg">1:1 Simetris</div>
+                <div class="text-[11px] text-zinc-400">Upload &amp; Download</div>
+              </div>
+              <div class="rounded-xl border border-white/5 bg-white/[0.02] p-3">
+                <div class="font-display text-base font-bold text-white sm:text-lg">Unlimited</div>
+                <div class="text-[11px] text-zinc-400">Tanpa Batas Kuota</div>
+              </div>
+              <div class="rounded-xl border border-white/5 bg-white/[0.02] p-3">
+                <div class="font-display text-base font-bold text-emerald-300 sm:text-lg">100% Fiber</div>
+                <div class="text-[11px] text-zinc-400">Tahan Cuaca</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Kartu Profil Sales -->
+          <div class="tilt-stage lg:col-span-5">
+            <div class="tilt-card glass-showcase overflow-hidden rounded-3xl p-4">
+              <div class="relative aspect-[4/4.3] w-full overflow-hidden rounded-2xl border border-white/10 bg-zinc-900">
+                <img
+                  id="salesPhoto"
+                  src="foto ganteng_2.jpeg"
+                  alt="M. Khoirul Fikri — Official Sales MyRepublic"
+                  class="h-full w-full object-cover object-top"
+                  onerror="handlePhotoError(this)"
+                />
+                <div class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4">
+                  <div class="font-display text-lg font-bold text-white">M. Khoirul Fikri</div>
+                  <div class="text-xs font-medium text-violet-200">Official Sales Representative • Banten</div>
+                </div>
+              </div>
+
+              <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+                <span class="rounded-full border border-emerald-400/25 bg-emerald-500/10 px-3 py-1 text-[11px] font-semibold text-emerald-300">
+                  Respon Cepat via WhatsApp
+                </span>
+                <div class="flex items-center gap-1.5">
+                  <label
+                    for="photoUploadInput"
+                    class="cursor-pointer rounded-lg border border-white/15 bg-white/5 px-2.5 py-1 text-[11px] font-semibold text-zinc-200 transition hover:border-violet-400/50 hover:text-white"
+                  >
+                    Ganti Foto
+                  </label>
+                  <input id="photoUploadInput" type="file" accept="image/*" class="hidden" />
+                  <button
+                    type="button"
+                    id="resetPhotoBtn"
+                    class="rounded-lg border border-white/10 bg-zinc-900 px-2.5 py-1 text-[11px] font-medium text-zinc-400 transition hover:text-white"
+                  >
+                    Reset
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Paket Hemat & Kalkulator Add-On (+PPN 11%) -->
+    <section id="paket-hemat" class="border-b border-white/10 py-10">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-violet-300">Paket Hemat</span>
+            <h2 class="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">Pilihan Irit untuk Rumah &amp; Kos</h2>
+            <p class="mt-1 text-sm text-zinc-400">Aktifkan toggle di kanan untuk simulasi Add-On Speed Upgrade (+PPN 11%).</p>
+          </div>
+
+          <label class="inline-flex cursor-pointer items-center gap-3 self-start rounded-2xl border border-violet-400/30 bg-violet-500/10 px-4 py-2.5 sm:self-auto">
+            <input id="addonToggle" type="checkbox" class="h-4 w-4 accent-violet-500" />
+            <div class="text-xs">
+              <div class="font-bold text-white">Add-On Speed Upgrade</div>
+              <div class="text-[11px] text-violet-200">Hitung otomatis +PPN 11%</div>
+            </div>
+          </label>
+        </div>
+
+        <div id="hematGrid" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+      </div>
+    </section>
+
+    <!-- 3. Paket Internet Only & Filter Kategori -->
+    <section id="paket-reguler" class="border-b border-white/10 py-10">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-300">Internet Only</span>
+            <h2 class="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">Kecepatan Tinggi &amp; Simetris</h2>
+            <p class="mt-1 text-sm text-zinc-400">Gratis instalasi dengan harga sudah termasuk PPN.</p>
+          </div>
+          <div id="categoryFilters" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="regulerGrid" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+      </div>
+    </section>
+
+    <!-- 4. Smart Package Advisor -->
+    <section id="advisor" class="border-b border-white/10 py-10">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="glass-card grid gap-6 rounded-3xl p-6 lg:grid-cols-12 lg:items-center">
+          <div class="space-y-5 lg:col-span-7">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-violet-300">Smart Package Advisor</span>
+              <h2 class="mt-1 font-display text-2xl font-bold text-white">Bingung Pilih Paket?</h2>
+              <p class="mt-1 text-sm text-zinc-400">Geser jumlah perangkat dan pilih aktivitas utama Anda.</p>
+            </div>
+
+            <div>
+              <div class="mb-2 flex items-center justify-between text-xs">
+                <span class="font-medium text-zinc-300">Jumlah Perangkat Aktif</span>
+                <span id="deviceCountLabel" class="font-bold text-violet-300">6 Perangkat</span>
+              </div>
+              <input id="deviceRange" type="range" min="1" max="20" value="6" class="w-full accent-violet-500" />
+            </div>
+
+            <div>
+              <label for="usageSelect" class="mb-1.5 block text-xs font-medium text-zinc-300">Kebutuhan Utama</label>
+              <select
+                id="usageSelect"
+                class="w-full rounded-xl border border-white/10 bg-zinc-900 px-3.5 py-2.5 text-sm text-white outline-none focus:border-violet-400"
+              >
+                <option value="hemat">Hemat (Browsing, Chat &amp; Sosmed)</option>
+                <option value="wfh" selected>WFH &amp; Streaming HD Keluarga</option>
+                <option value="gaming">Gaming Kompetitif &amp; Kreator Konten</option>
+                <option value="business">Usaha / Kafe / Banyak Perangkat</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="advisorResult" class="rounded-2xl border border-violet-400/25 bg-black/35 p-5 lg:col-span-5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Tabel Perbandingan & Value Score -->
+    <section id="perbandingan" class="border-b border-white/10 py-10">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Transparansi Harga</span>
+          <h2 class="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">Perbandingan Semua Paket</h2>
+        </div>
+
+        <div class="glass-card mt-5 overflow-hidden rounded-2xl">
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[680px] text-left text-sm">
+              <thead class="border-b border-white/10 bg-white/[0.03] text-xs uppercase tracking-wider text-zinc-400">
+                <tr>
+                  <th class="px-5 py-3.5 font-semibold">Paket</th>
+                  <th class="px-5 py-3.5 font-semibold">Kecepatan</th>
+                  <th class="px-5 py-3.5 font-semibold">Harga / Bln</th>
+                  <th class="px-5 py-3.5 font-semibold">Value / Mbps</th>
+                  <th class="px-5 py-3.5 font-semibold">Catatan</th>
+                  <th class="px-5 py-3.5 text-right font-semibold">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="comparisonBody" class="divide-y divide-white/5"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Form Cek Coverage GPS & WhatsApp Live Preview -->
+    <section id="pesan" class="py-10 pb-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-6">
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-300">Pendaftaran &amp; Cek Jaringan</span>
+          <h2 class="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">Cek Coverage &amp; Kirim ke WhatsApp</h2>
+          <p class="mt-1 text-sm text-zinc-400">
+            Cukup klik tombol <strong class="text-white">Ambil Lokasi Saya Otomatis (GPS)</strong> agar titik rumah Anda langsung terkirim akurat ke WhatsApp.
+          </p>
+        </div>
+
+        <div class="glass-card grid gap-6 rounded-3xl p-5 sm:p-6 lg:grid-cols-12">
+          <!-- Form Kiri -->
+          <form id="orderForm" class="space-y-4 lg:col-span-6">
+            <div class="grid gap-3 sm:grid-cols-2">
+              <div>
+                <label for="namaInput" class="mb-1 block text-xs font-medium text-zinc-300">Nama Lengkap</label>
+                <input
+                  id="namaInput"
+                  type="text"
+                  placeholder="Contoh: Budi Santoso"
+                  class="w-full rounded-xl border border-white/10 bg-zinc-900 px-3.5 py-2.5 text-sm text-white outline-none focus:border-violet-400"
+                />
+              </div>
+              <div>
+                <label for="areaInput" class="mb-1 block text-xs font-medium text-zinc-300">Wilayah (Banten)</label>
+                <select
+                  id="areaInput"
+                  class="w-full rounded-xl border border-white/10 bg-zinc-900 px-3.5 py-2.5 text-sm text-white outline-none focus:border-violet-400"
+                >
+                  <option value="Kota Serang">Kota Serang</option>
+                  <option value="Kab. Serang">Kab. Serang</option>
+                  <option value="Kota Cilegon">Kota Cilegon</option>
+                  <option value="Kab. Pandeglang">Kab. Pandeglang</option>
+                  <option value="Kab. Lebak">Kab. Lebak</option>
+                  <option value="Kab. Tangerang">Kab. Tangerang</option>
+                  <option value="Kota Tangerang">Kota Tangerang</option>
+                  <option value="Kota Tangerang Selatan">Kota Tangerang Selatan</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="kecamatanInput" class="mb-1 block text-xs font-medium text-zinc-300">Kecamatan / Kelurahan / Desa</label>
+              <input
+                id="kecamatanInput"
+                type="text"
+                placeholder="Terisi otomatis dari GPS atau ketik manual"
+                class="w-full rounded-xl border border-white/10 bg-zinc-900 px-3.5 py-2.5 text-sm text-white outline-none focus:border-violet-400"
+              />
+            </div>
+
+            <!-- Cek Coverage Otomatis via GPS Lokasi Pelanggan -->
+            <div class="space-y-3 rounded-2xl border border-violet-400/25 bg-zinc-950/80 p-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-violet-200">Cek Coverage Otomatis (GPS Rumah Anda)</span>
+                <span class="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[10px] font-semibold text-emerald-300">Akurat &amp; Mudah</span>
+              </div>
+
+              <div class="rounded-xl border border-emerald-400/25 bg-emerald-500/10 p-3">
+                <p class="text-xs leading-relaxed text-zinc-200">
+                  Klik tombol di bawah agar sistem otomatis mengambil <strong class="text-white">titik lokasi GPS rumah Anda</strong> tanpa perlu repot mencari link Google Maps sendiri.
+                </p>
+                <button
+                  type="button"
+                  id="detectGpsBtn"
+                  class="mt-2.5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-500 px-4 py-2.5 text-xs font-bold text-zinc-950 shadow-lg shadow-emerald-950/40 transition hover:bg-emerald-400"
+                >
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M12 21s-7-4.35-7-10a7 7 0 0 1 14 0c0 5.65-7 10-7 10z" />
+                    <circle cx="12" cy="11" r="3" />
+                  </svg>
+                  <span>Ambil Lokasi Saya Otomatis (GPS)</span>
+                </button>
+                <div id="gpsFeedback" class="mt-2 text-[11px] text-emerald-200"></div>
+                <div id="gpsFallbackBox" class="mt-2.5 hidden rounded-xl border border-amber-400/30 bg-amber-500/10 p-3 text-[11px] leading-relaxed text-amber-100">
+                  <div class="font-bold text-amber-200">Cara cepat kalau GPS ditolak / diblokir:</div>
+                  <ol class="mt-1 list-decimal space-y-0.5 pl-4 text-zinc-200">
+                    <li>Klik ikon <strong>gembok / pengaturan</strong> di samping alamat website → ubah <strong>Lokasi</strong> menjadi <strong>Izinkan</strong>, lalu klik tombol GPS lagi.</li>
+                    <li>Atau langsung isi <strong>Kecamatan / Kelurahan</strong> di bawah lalu klik <strong>Cek Coverage via WA</strong>.</li>
+                  </ol>
+                  <div class="mt-2 flex flex-wrap gap-2">
+                    <a
+                      href="https://www.google.com/maps"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="rounded-lg border border-amber-300/40 bg-amber-400/15 px-2.5 py-1 font-semibold text-amber-100 transition hover:bg-amber-400/25"
+                    >
+                      Buka Google Maps
+                    </a>
+                    <button
+                      type="button"
+                      onclick="document.getElementById('kecamatanInput')?.focus()"
+                      class="rounded-lg border border-white/15 bg-white/10 px-2.5 py-1 font-semibold text-white transition hover:bg-white/20"
+                    >
+                      Isi Kecamatan Manual
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <label for="mapsPinInput" class="mb-1 block text-[11px] font-medium text-zinc-300">Link Google Maps Lokasi Anda (Otomatis dari GPS)</label>
+                <div class="flex flex-wrap gap-2">
+                  <input
+                    id="mapsPinInput"
+                    type="url"
+                    placeholder="Terisi otomatis setelah klik Ambil Lokasi GPS"
+                    class="min-w-[180px] flex-1 rounded-xl border border-white/10 bg-zinc-900 px-3 py-2 text-xs text-white outline-none focus:border-violet-400"
+                  />
+                  <a
+                    id="mapsExternalLink"
+                    href="https://www.google.com/maps"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex shrink-0 items-center rounded-xl border border-emerald-400/35 bg-emerald-500/15 px-3 py-2 text-xs font-semibold text-emerald-200 transition hover:bg-emerald-500/25"
+                  >
+                    Lihat Titik
+                  </a>
+                  <button
+                    type="button"
+                    id="directCoverageWaBtn"
+                    class="inline-flex shrink-0 items-center rounded-xl bg-violet-600 px-3 py-2 text-xs font-bold text-white transition hover:bg-violet-500"
+                  >
+                    Cek Coverage via WA
+                  </button>
+                </div>
+                <div id="coverageStatus" class="mt-1.5 text-[11px] text-zinc-400">
+                  Status lokasi: <strong class="text-white">Menunggu deteksi GPS pelanggan</strong> (atau isi wilayah manual).
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <label for="paketSelect" class="mb-1 block text-xs font-medium text-zinc-300">Pilihan Paket</label>
+              <select
+                id="paketSelect"
+                class="w-full rounded-xl border border-white/10 bg-zinc-900 px-3.5 py-2.5 text-sm text-white outline-none focus:border-violet-400"
+              ></select>
+            </div>
+
+            <div class="flex flex-wrap gap-3 pt-1">
+              <button
+                type="submit"
+                class="flex-1 rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-zinc-950 transition hover:bg-emerald-400"
+              >
+                Kirim ke WhatsApp
+              </button>
+              <button
+                type="button"
+                id="copyMsgBtn"
+                class="rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+              >
+                Salin Teks
+              </button>
+            </div>
+
+            <!-- Pengaturan Nomor WA Sales -->
+            <div class="rounded-2xl border border-white/10 bg-zinc-950/70 p-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label for="waTargetInput" class="text-xs font-semibold text-zinc-300">Nomor WhatsApp Tujuan (Sales)</label>
+                <span id="waTargetBadge" class="text-[11px] text-emerald-300">Aktif: +6285124377565</span>
+              </div>
+              <div class="mt-2 flex gap-2">
+                <input
+                  id="waTargetInput"
+                  type="tel"
+                  placeholder="Contoh: 085124377565"
+                  class="min-w-0 flex-1 rounded-xl border border-white/10 bg-zinc-900 px-3 py-2 text-xs text-white outline-none focus:border-emerald-400"
+                />
+                <button
+                  type="button"
+                  id="saveWaTargetBtn"
+                  class="shrink-0 rounded-xl border border-emerald-400/35 bg-emerald-500/15 px-3 py-2 text-xs font-semibold text-emerald-200 transition hover:bg-emerald-500/25"
+                >
+                  Simpan WA
+                </button>
+              </div>
+            </div>
+
+            <div id="copyFeedback" class="min-h-[18px] text-xs text-emerald-300"></div>
+          </form>
+
+          <!-- Live Preview Kanan -->
+          <div class="flex flex-col justify-between rounded-2xl border border-white/10 bg-black/35 p-5 lg:col-span-6">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Live Preview WhatsApp</span>
+                <span class="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-medium text-emerald-300">Siap Kirim</span>
+              </div>
+              <pre
+                id="waPreview"
+                class="mt-3 whitespace-pre-wrap rounded-xl border border-white/5 bg-zinc-950/90 p-4 font-sans text-xs leading-relaxed text-zinc-200"
+              ></pre>
+            </div>
+            <p class="mt-3 text-[11px] text-zinc-500">
+              Pesan otomatis mengarah ke WhatsApp aktif <code class="text-zinc-300">+62 851-2437-7565</code> (bisa diubah dari kolom di samping).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-[#070709] py-6">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex h-9 items-center rounded-xl bg-white px-3">
+          <img
+            src="logo-myrepublic.png"
+            alt="Logo MyRepublic"
+            class="h-5 w-auto object-contain"
+            onerror="handleLogoError(this, 'footerLogoFallback')"
+          />
+          <span id="footerLogoFallback" class="hidden font-display text-xs font-extrabold text-zinc-950">
+            MyRepublic
+          </span>
+        </span>
+        <div class="text-xs text-zinc-400">
+          © 2026 MyRepublic • Layanan Pemasaran Banten (Serang &amp; Cilegon)
+        </div>
+      </div>
+      <div class="text-xs text-zinc-500">
+        Promo Desember • Harga &amp; ketentuan mengikuti program aktif
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const WA_NUMBER = '6285124377565';
+    const WA_STORAGE_KEY = 'myrepublic_wa_target_v2';
+    const PHOTO_STORAGE_KEY = 'myrepublic_sales_photo_v1';
+    const DEFAULT_PHOTO_SOURCES = [
+      'foto ganteng_2.jpeg',
+      'foto ganteng.jpeg',
+      'https://placehold.co/640x800/181822/d8b4fe?text=M.+Khoirul+Fikri'
+    ];
+    let photoFallbackIndex = 0;
+
+    const CATEGORIES = ['Semua', 'Home Fiber', 'Gaming & Creator', 'Bussiness'];
+
+    const PAKET_HEMAT = [
+      { id: 'ringan-a', name: 'RINGAN A', tag: 'Entry', baseSpeed: 10, upgradeSpeed: 30, price: 116550, addonNet: 20000 },
+      { id: 'ringan-b', name: 'RINGAN B', tag: 'Populer', baseSpeed: 25, upgradeSpeed: 50, price: 127650, addonNet: 25000 },
+      { id: 'ringan-c', name: 'RINGAN C', tag: 'WFH', baseSpeed: 40, upgradeSpeed: 75, price: 149850, addonNet: 35000 },
+      { id: 'ringan-d', name: 'RINGAN D', tag: 'Keluarga', baseSpeed: 60, upgradeSpeed: 100, price: 172050, addonNet: 45000 }
+    ];
+
+    const PAKET_REGULER = [
+      { id: 'value', name: 'VALUE', category: 'Home Fiber', speed: 50, displaySpeed: '50 Mbps', price: 222000, note: 'Gratis Instalasi • Include PPN' },
+      { id: 'neo', name: 'NEO', category: 'Home Fiber', speed: 100, displaySpeed: '100 → 200 Mbps', price: 249750, note: 'Bonus Speed Upgrade 6 Bulan' },
+      { id: 'velo', name: 'VELO', category: 'Gaming & Creator', speed: 150, displaySpeed: '150 → 300 Mbps', price: 277500, note: 'Bonus Speed Upgrade 6 Bulan' },
+      { id: 'nexus', name: 'NEXUS', category: 'Bussiness', speed: 300, displaySpeed: '300 → 400 Mbps', price: 333000, note: 'Prioritas Kapasitas & Vidio Lite' }
+    ];
+
+    const BANTEN_MAP_QUERIES = {
+      'Kota Serang': 'https://www.google.com/maps/search/?api=1&query=Kota+Serang+Banten',
+      'Kab. Serang': 'https://www.google.com/maps/search/?api=1&query=Kabupaten+Serang+Banten',
+      'Kota Cilegon': 'https://www.google.com/maps/search/?api=1&query=Kota+Cilegon+Banten',
+      'Kab. Pandeglang': 'https://www.google.com/maps/search/?api=1&query=Kabupaten+Pandeglang+Banten',
+      'Kab. Lebak': 'https://www.google.com/maps/search/?api=1&query=Kabupaten+Lebak+Banten',
+      'Kab. Tangerang': 'https://www.google.com/maps/search/?api=1&query=Kabupaten+Tangerang+Banten',
+      'Kota Tangerang': 'https://www.google.com/maps/search/?api=1&query=Kota+Tangerang+Banten',
+      'Kota Tangerang Selatan': 'https://www.google.com/maps/search/?api=1&query=Kota+Tangerang+Selatan+Banten'
+    };
+
+    let addonEnabled = false;
+    let activeCategory = 'Semua';
+    let selectedCoverage = {
+      name: 'Lokasi GPS Pelanggan (Belum Dideteksi)',
+      address: 'Provinsi Banten',
+      coords: '',
+      url: ''
+    };
+
+    function formatRp(amount) {
+      return new Intl.NumberFormat('id-ID', {
+        style: 'currency',
+        currency: 'IDR',
+        maximumFractionDigits: 0
+      }).format(Math.round(Number(amount) || 0));
+    }
+
+    function handleLogoError(imgEl, fallbackId) {
+      try {
+        if (imgEl) imgEl.classList.add('hidden');
+        const fallback = document.getElementById(fallbackId);
+        if (fallback) fallback.classList.remove('hidden');
+      } catch (_) {}
+    }
+
+    function handlePhotoError(imgEl) {
+      try {
+        if (!imgEl) return;
+        photoFallbackIndex += 1;
+        if (photoFallbackIndex < DEFAULT_PHOTO_SOURCES.length) {
+          imgEl.src = DEFAULT_PHOTO_SOURCES[photoFallbackIndex];
+          return;
+        }
+        imgEl.src = 'https://placehold.co/640x800/181822/d8b4fe?text=M.+Khoirul+Fikri';
+      } catch (_) {}
+    }
+
+    function normalizeWaNumber(raw) {
+      const digits = String(raw || '').replace(/\D+/g, '');
+      if (!digits) return WA_NUMBER;
+      if (digits.startsWith('0')) return `62${digits.slice(1)}`;
+      if (digits.startsWith('8')) return `62${digits}`;
+      return digits;
+    }
+
+    function getActiveWaNumber() {
+      try {
+        const saved = localStorage.getItem(WA_STORAGE_KEY);
+        return normalizeWaNumber(saved || WA_NUMBER);
+      } catch (_) {
+        return WA_NUMBER;
+      }
+    }
+
+    function syncWaTargetUi() {
+      const active = getActiveWaNumber();
+      const inputEl = document.getElementById('waTargetInput');
+      const badgeEl = document.getElementById('waTargetBadge');
+      if (inputEl && document.activeElement !== inputEl) inputEl.value = active;
+      if (badgeEl) badgeEl.textContent = `Aktif: +${active}`;
+    }
+
+    function buildWaMessage() {
+      const nama = (document.getElementById('namaInput')?.value || '').trim() || '[Nama Lengkap]';
+      const area = document.getElementById('areaInput')?.value || 'Kota Serang';
+      const kecamatan = (document.getElementById('kecamatanInput')?.value || '').trim() || '[Kecamatan / Kelurahan]';
+      const mode = document.getElementById('coverageModeInput')?.value || 'Cek Coverage Jaringan';
+      const paket = document.getElementById('paketSelect')?.value || 'Belum dipilih';
+      const pin = (document.getElementById('mapsPinInput')?.value || '').trim();
+      const mapsLink = pin || selectedCoverage.url || BANTEN_MAP_QUERIES[area] || '';
+
+      return [
+        `Halo Mas Fikri (MyRepublic), saya ingin *${mode}*.`,
+        `• Nama: ${nama}`,
+        `• Wilayah: ${area}`,
+        `• Kec/Kel: ${kecamatan}`,
+        selectedCoverage.coords ? `• Koordinat Rumah: ${selectedCoverage.coords}` : null,
+        `• Paket: ${paket}`,
+        `• Sumber Lokasi: ${selectedCoverage.name}`,
+        mapsLink ? `• Titik Google Maps: ${mapsLink}` : null
+      ].filter(Boolean).join('\n');
+    }
+
+    function matchBantenArea(text) {
+      const t = String(text || '').toLowerCase();
+      if (t.includes('cilegon')) return 'Kota Cilegon';
+      if (t.includes('kota serang') || t.includes('serang city')) return 'Kota Serang';
+      if (t.includes('serang')) return 'Kab. Serang';
+      if (t.includes('pandeglang')) return 'Kab. Pandeglang';
+      if (t.includes('lebak') || t.includes('rangkas')) return 'Kab. Lebak';
+      if (t.includes('tangerang selatan') || t.includes('tangsel')) return 'Kota Tangerang Selatan';
+      if (t.includes('kota tangerang')) return 'Kota Tangerang';
+      if (t.includes('tangerang')) return 'Kab. Tangerang';
+      return '';
+    }
+
+    async function reverseGeocodeCustomer(lat, lng) {
+      try {
+        const res = await fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${lat}&lon=${lng}&zoom=16&addressdetails=1`);
+        if (!res.ok) return null;
+        const data = await res.json();
+        const addr = data.address || {};
+        const cityText = [addr.city, addr.county, addr.municipality, addr.state_district, data.display_name].filter(Boolean).join(' ');
+        const matchedArea = matchBantenArea(cityText);
+        const subParts = [
+          addr.village || addr.suburb || addr.neighbourhood,
+          addr.city_district || addr.district || addr.town
+        ].filter(Boolean);
+        return {
+          area: matchedArea,
+          kecamatan: subParts.join(', '),
+          display: data.display_name || ''
+        };
+      } catch (_) {
+        return null;
+      }
+    }
+
+    function detectCustomerLocation() {
+      const btn = document.getElementById('detectGpsBtn');
+      const feedback = document.getElementById('gpsFeedback');
+      const fallbackBox = document.getElementById('gpsFallbackBox');
+      const pinInput = document.getElementById('mapsPinInput');
+      const areaInput = document.getElementById('areaInput');
+      const kecInput = document.getElementById('kecamatanInput');
+      const linkEl = document.getElementById('mapsExternalLink');
+      const statusEl = document.getElementById('coverageStatus');
+
+      if (!navigator.geolocation) {
+        if (feedback) {
+          feedback.textContent = 'Browser ini tidak mendukung GPS otomatis. Silakan isi Kecamatan/Kelurahan secara manual.';
+          feedback.className = 'mt-2 text-[11px] text-amber-300';
+        }
+        if (fallbackBox) fallbackBox.classList.remove('hidden');
+        return;
+      }
+
+      if (btn) btn.disabled = true;
+      if (fallbackBox) fallbackBox.classList.add('hidden');
+      if (feedback) {
+        feedback.textContent = 'Sedang mendeteksi titik koordinat rumah Anda... Klik "Izinkan / Allow" lokasi.';
+        feedback.className = 'mt-2 text-[11px] text-violet-200';
+      }
+
+      navigator.geolocation.getCurrentPosition(
+        async (pos) => {
+          const lat = pos.coords.latitude.toFixed(6);
+          const lng = pos.coords.longitude.toFixed(6);
+          const accuracy = Math.round(pos.coords.accuracy || 0);
+          const exactMapsUrl = `https://www.google.com/maps?q=${lat},${lng}`;
+
+          selectedCoverage = {
+            name: `GPS Rumah Akurat (±${accuracy}m)`,
+            address: `${lat}, ${lng}`,
+            coords: `${lat}, ${lng}`,
+            url: exactMapsUrl
+          };
+
+          if (pinInput) pinInput.value = exactMapsUrl;
+          if (linkEl) linkEl.href = exactMapsUrl;
+          if (statusEl) {
+            statusEl.innerHTML = `Status lokasi: <strong class="text-emerald-300">Koordinat Terkunci</strong> (${lat}, ${lng} • ±${accuracy} m)`;
+          }
+          if (feedback) {
+            feedback.textContent = 'Koordinat terkunci! Sedang membaca wilayah & kecamatan otomatis...';
+            feedback.className = 'mt-2 text-[11px] text-emerald-300';
+          }
+
+          const geo = await reverseGeocodeCustomer(lat, lng);
+          if (geo) {
+            if (geo.area && areaInput) areaInput.value = geo.area;
+            if (geo.kecamatan && kecInput) kecInput.value = geo.kecamatan;
+            if (statusEl) {
+              statusEl.innerHTML = `Status lokasi: <strong class="text-emerald-300">Sistematis Terdeteksi</strong> — ${geo.area || 'Banten'} (${lat}, ${lng})`;
+            }
+            if (feedback) {
+              feedback.textContent = `Berhasil! Wilayah ${geo.area || ''} & titik koordinat rumah Anda sudah siap dikirim ke WhatsApp.`;
+              feedback.className = 'mt-2 text-[11px] text-emerald-300';
+            }
+          } else if (feedback) {
+            feedback.textContent = 'Koordinat rumah terkunci & siap dikirim ke WhatsApp.';
+          }
+
+          if (fallbackBox) fallbackBox.classList.add('hidden');
+          if (btn) btn.disabled = false;
+          updateWaPreview();
+        },
+        (err) => {
+          if (btn) btn.disabled = false;
+          let msg = 'Gagal mengambil lokasi. Silakan aktifkan GPS HP lalu coba lagi.';
+          if (err && err.code === 1) {
+            msg = 'Izin lokasi ditolak oleh browser / mode preview. Ikuti panduan cepat di bawah agar tetap bisa cek coverage.';
+          } else if (err && err.code === 2) {
+            msg = 'Sinyal lokasi tidak tersedia. Coba di area terbuka atau isi Kecamatan secara manual.';
+          } else if (err && err.code === 3) {
+            msg = 'Waktu deteksi GPS habis. Silakan tekan tombol Ambil Lokasi Saya lagi.';
+          }
+          if (feedback) {
+            feedback.textContent = msg;
+            feedback.className = 'mt-2 text-[11px] text-amber-300';
+          }
+          if (fallbackBox) fallbackBox.classList.remove('hidden');
+        },
+        { enableHighAccuracy: true, timeout: 12000, maximumAge: 0 }
+      );
+    }
+
+    function openWhatsAppWithMessage() {
+      const targetWa = getActiveWaNumber();
+      const url = `https://wa.me/${targetWa}?text=${encodeURIComponent(buildWaMessage())}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    function initSalesPhotoUpload() {
+      const imgEl = document.getElementById('salesPhoto');
+      const inputEl = document.getElementById('photoUploadInput');
+      const resetBtn = document.getElementById('resetPhotoBtn');
+
+      try {
+        const saved = localStorage.getItem(PHOTO_STORAGE_KEY);
+        if (saved && imgEl) imgEl.src = saved;
+      } catch (_) {}
+
+      if (inputEl && imgEl) {
+        inputEl.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            const dataUrl = String(reader.result || '');
+            imgEl.src = dataUrl;
+            try { localStorage.setItem(PHOTO_STORAGE_KEY, dataUrl); } catch (_) {}
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      if (resetBtn && imgEl) {
+        resetBtn.addEventListener('click', () => {
+          photoFallbackIndex = 0;
+          try { localStorage.removeItem(PHOTO_STORAGE_KEY); } catch (_) {}
+          imgEl.src = DEFAULT_PHOTO_SOURCES[0];
+          if (inputEl) inputEl.value = '';
+        });
+      }
+    }
+
+    function getHematPricing(pkg) {
+      if (!addonEnabled) {
+        return { speed: `${pkg.baseSpeed} Mbps`, total: pkg.price, label: 'Harga Dasar' };
+      }
+      const addonWithPpn = pkg.addonNet * 1.11;
+      return {
+        speed: `${pkg.upgradeSpeed} Mbps (Upgrade)`,
+        total: pkg.price + addonWithPpn,
+        label: 'Termasuk Add-On +PPN 11%'
+      };
+    }
+
+    function renderHemat() {
+      const grid = document.getElementById('hematGrid');
+      if (!grid) return;
+
+      grid.innerHTML = PAKET_HEMAT.map((pkg) => {
+        const info = getHematPricing(pkg);
+        const labelText = `${pkg.name} (${info.speed}) - ${formatRp(info.total)}/bln`;
+        return `
+          <div class="glass-card flex flex-col justify-between rounded-2xl p-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-base font-bold text-white">${pkg.name}</span>
+                <span class="rounded-full bg-violet-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-violet-200">${pkg.tag}</span>
+              </div>
+              <div class="mt-3 font-display text-2xl font-bold text-white">${info.speed}</div>
+              <div class="mt-1 text-xs text-zinc-400">${info.label}</div>
+              <div class="mt-4 font-display text-xl font-bold text-emerald-300">
+                ${formatRp(info.total)}<span class="text-xs font-normal text-zinc-400">/bln</span>
+              </div>
+            </div>
+            <button
+              type="button"
+              onclick="selectPackage('${encodeURIComponent(labelText)}')"
+              class="mt-5 w-full rounded-xl border border-white/15 bg-white/5 py-2.5 text-xs font-bold text-white transition hover:border-violet-400/50 hover:bg-violet-500/20"
+            >
+              Pilih Paket
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderCategories() {
+      const wrap = document.getElementById('categoryFilters');
+      if (!wrap) return;
+      wrap.innerHTML = CATEGORIES.map((cat) => {
+        const active = cat === activeCategory;
+        return `
+          <button
+            type="button"
+            onclick="setCategory('${encodeURIComponent(cat)}')"
+            class="rounded-xl px-3.5 py-2 text-xs font-semibold transition ${
+              active
+                ? 'bg-violet-600 text-white shadow-md shadow-violet-950/60'
+                : 'border border-white/10 bg-zinc-900 text-zinc-300 hover:border-white/25'
+            }"
+          >
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function setCategory(encodedCat) {
+      activeCategory = decodeURIComponent(encodedCat);
+      renderCategories();
+      renderReguler();
+    }
+
+    function renderReguler() {
+      const grid = document.getElementById('regulerGrid');
+      if (!grid) return;
+
+      const list = activeCategory === 'Semua'
+        ? PAKET_REGULER
+        : PAKET_REGULER.filter((p) => p.category === activeCategory);
+
+      grid.innerHTML = list.map((pkg) => {
+        const labelText = `${pkg.name} (${pkg.displaySpeed}) - ${formatRp(pkg.price)}/bln`;
+        const featured = pkg.id === 'neo' || pkg.id === 'velo';
+        return `
+          <div class="glass-card flex flex-col justify-between rounded-2xl p-5 ${featured ? 'ring-1 ring-violet-400/40' : ''}">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg font-bold text-white">${pkg.name}</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-zinc-300">${pkg.category}</span>
+              </div>
+              <div class="mt-3 font-display text-xl font-bold text-violet-200">${pkg.displaySpeed}</div>
+              <div class="mt-1 text-xs text-emerald-300">${pkg.note}</div>
+              <div class="mt-4 font-display text-2xl font-bold text-white">
+                ${formatRp(pkg.price)}<span class="text-xs font-normal text-zinc-400">/bln</span>
+              </div>
+            </div>
+            <button
+              type="button"
+              onclick="selectPackage('${encodeURIComponent(labelText)}')"
+              class="mt-5 w-full rounded-xl bg-gradient-to-r from-[#7C3AED] to-[#A855F7] py-2.5 text-xs font-bold text-white transition hover:brightness-110"
+            >
+              Pilih Paket
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderComparison() {
+      const tbody = document.getElementById('comparisonBody');
+      if (!tbody) return;
+
+      const rows = [
+        ...PAKET_HEMAT.map((p) => ({
+          name: `${p.name} (Hemat)`,
+          speedNum: p.baseSpeed,
+          speedText: `${p.baseSpeed} Mbps`,
+          price: p.price,
+          note: `Add-On +${p.upgradeSpeed} Mbps (belum PPN)`
+        })),
+        ...PAKET_REGULER.map((p) => ({
+          name: p.name,
+          speedNum: p.speed,
+          speedText: p.displaySpeed,
+          price: p.price,
+          note: p.note
+        }))
+      ];
+
+      tbody.innerHTML = rows.map((r) => {
+        const perMbps = Math.round(r.price / r.speedNum);
+        const labelText = `${r.name} (${r.speedText}) - ${formatRp(r.price)}/bln`;
+        return `
+          <tr class="hover:bg-white/[0.02]">
+            <td class="px-5 py-3.5 font-semibold text-white">${r.name}</td>
+            <td class="px-5 py-3.5 text-zinc-300">${r.speedText}</td>
+            <td class="px-5 py-3.5 font-semibold text-emerald-300">${formatRp(r.price)}</td>
+            <td class="px-5 py-3.5 text-zinc-400">~${formatRp(perMbps)}</td>
+            <td class="px-5 py-3.5 text-xs text-zinc-400">${r.note}</td>
+            <td class="px-5 py-3.5 text-right">
+              <button
+                type="button"
+                onclick="selectPackage('${encodeURIComponent(labelText)}')"
+                class="rounded-lg border border-violet-400/35 bg-violet-500/15 px-3 py-1.5 text-xs font-semibold text-violet-100 hover:bg-violet-500/25"
+              >
+                Pilih
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function updateAdvisor() {
+      const rangeEl = document.getElementById('deviceRange');
+      const usageEl = document.getElementById('usageSelect');
+      const labelEl = document.getElementById('deviceCountLabel');
+      const resultEl = document.getElementById('advisorResult');
+      if (!rangeEl || !usageEl || !resultEl) return;
+
+      const devices = Number(rangeEl.value || 6);
+      const usage = usageEl.value;
+      if (labelEl) labelEl.textContent = `${devices} Perangkat`;
+
+      let rec = PAKET_REGULER[1];
+      let reason = 'Seimbang untuk streaming HD, meeting online, dan upload cepat.';
+
+      if (usage === 'hemat' && devices <= 4) {
+        rec = { name: 'RINGAN B', displaySpeed: '25 Mbps', price: 127650 };
+        reason = 'Paling irit untuk kebutuhan harian ringan dan chat.';
+      } else if (usage === 'business' || devices >= 14) {
+        rec = { name: 'NEXUS', displaySpeed: '300 → 400 Mbps', price: 333000 };
+        reason = 'Menjaga latensi tetap rendah saat banyak perangkat aktif bersamaan.';
+      } else if (usage === 'gaming' || devices >= 8) {
+        rec = { name: 'VELO', displaySpeed: '150 → 300 Mbps', price: 277500 };
+        reason = 'Ideal untuk gaming kompetitif, konten kreator, dan rumah tangga aktif.';
+      }
+
+      const labelText = `${rec.name} (${rec.displaySpeed}) - ${formatRp(rec.price)}/bln`;
+      resultEl.innerHTML = `
+        <div class="text-xs font-semibold text-violet-200">Rekomendasi Terbaik</div>
+        <div class="mt-1 font-display text-2xl font-bold text-white">${rec.name} • ${rec.displaySpeed}</div>
+        <div class="mt-1 text-sm font-semibold text-emerald-300">${formatRp(rec.price)} / bulan</div>
+        <p class="mt-2 text-xs leading-relaxed text-zinc-300">${reason}</p>
+        <button
+          type="button"
+          onclick="selectPackage('${encodeURIComponent(labelText)}')"
+          class="mt-4 w-full rounded-xl bg-white px-4 py-2.5 text-xs font-bold text-zinc-950 transition hover:bg-zinc-200"
+        >
+          Gunakan Paket Ini
+        </button>
+      `;
+    }
+
+    function populateDropdown() {
+      const select = document.getElementById('paketSelect');
+      if (!select) return;
+
+      const hematOptions = PAKET_HEMAT.map((p) => {
+        const info = getHematPricing(p);
+        return `${p.name} (${info.speed}) - ${formatRp(info.total)}/bln`;
+      });
+      const regulerOptions = PAKET_REGULER.map(
+        (p) => `${p.name} (${p.displaySpeed}) - ${formatRp(p.price)}/bln`
+      );
+
+      const all = [...hematOptions, ...regulerOptions];
+      const current = select.value;
+      select.innerHTML = all.map((opt) => `<option value="${opt}">${opt}</option>`).join('');
+      if (current && all.includes(current)) select.value = current;
+    }
+
+    function updateWaPreview() {
+      const preview = document.getElementById('waPreview');
+      if (preview) preview.textContent = buildWaMessage();
+    }
+
+    function selectPackage(encodedLabel) {
+      const label = decodeURIComponent(encodedLabel);
+      const select = document.getElementById('paketSelect');
+      if (select) {
+        const exists = Array.from(select.options).some((o) => o.value === label);
+        if (!exists) {
+          const opt = document.createElement('option');
+          opt.value = label;
+          opt.textContent = label;
+          select.prepend(opt);
+        }
+        select.value = label;
+      }
+      updateWaPreview();
+      const target = document.getElementById('pesan');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function initSmoothTilt() {
+      if (window.matchMedia('(hover: none), (prefers-reduced-motion: reduce)').matches) return;
+
+      document.querySelectorAll('.tilt-stage').forEach((stage) => {
+        const card = stage.querySelector('.tilt-card');
+        if (!card) return;
+        let rafId = null;
+
+        stage.addEventListener('pointermove', (e) => {
+          const rect = stage.getBoundingClientRect();
+          const px = (e.clientX - rect.left) / rect.width - 0.5;
+          const py = (e.clientY - rect.top) / rect.height - 0.5;
+          if (rafId) cancelAnimationFrame(rafId);
+          rafId = requestAnimationFrame(() => {
+            card.style.transform = `rotateX(${(-py * 7).toFixed(2)}deg) rotateY(${(px * 7).toFixed(2)}deg)`;
+          });
+        });
+
+        stage.addEventListener('pointerleave', () => {
+          if (rafId) cancelAnimationFrame(rafId);
+          card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+        });
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      try {
+        initSalesPhotoUpload();
+        syncWaTargetUi();
+        renderCategories();
+        renderHemat();
+        renderReguler();
+        renderComparison();
+        updateAdvisor();
+        populateDropdown();
+        updateWaPreview();
+        initSmoothTilt();
+
+        document.getElementById('addonToggle')?.addEventListener('change', (e) => {
+          addonEnabled = Boolean(e.target.checked);
+          renderHemat();
+          populateDropdown();
+          updateWaPreview();
+        });
+
+        ['namaInput', 'areaInput', 'kecamatanInput', 'coverageModeInput', 'paketSelect', 'mapsPinInput'].forEach((id) => {
+          const el = document.getElementById(id);
+          if (!el) return;
+          el.addEventListener('input', () => {
+            if (id === 'areaInput' && !(document.getElementById('mapsPinInput')?.value || '').trim()) {
+              const areaUrl = BANTEN_MAP_QUERIES[el.value];
+              if (areaUrl) {
+                selectedCoverage = { name: `Wilayah ${el.value}`, address: 'Provinsi Banten', url: areaUrl };
+                const linkEl = document.getElementById('mapsExternalLink');
+                const statusEl = document.getElementById('coverageStatus');
+                if (linkEl) linkEl.href = areaUrl;
+                if (statusEl) statusEl.innerHTML = `Acuan aktif: <strong class="text-white">Wilayah ${el.value}</strong> (Provinsi Banten)`;
+              }
+            }
+            updateWaPreview();
+          });
+          el.addEventListener('change', updateWaPreview);
+        });
+
+        document.getElementById('deviceRange')?.addEventListener('input', updateAdvisor);
+        document.getElementById('usageSelect')?.addEventListener('change', updateAdvisor);
+
+        const copyBtn = document.getElementById('copyMsgBtn');
+        const feedback = document.getElementById('copyFeedback');
+        copyBtn?.addEventListener('click', () => {
+          const temp = document.createElement('textarea');
+          temp.value = buildWaMessage();
+          temp.setAttribute('readonly', '');
+          temp.style.position = 'absolute';
+          temp.style.left = '-9999px';
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand('copy');
+            if (feedback) feedback.textContent = 'Teks pesan WhatsApp berhasil disalin.';
+          } catch (_) {
+            if (feedback) feedback.textContent = 'Gagal menyalin otomatis, silakan salin dari preview.';
+          }
+          document.body.removeChild(temp);
+        });
+
+        document.getElementById('directCoverageWaBtn')?.addEventListener('click', openWhatsAppWithMessage);
+        document.getElementById('detectGpsBtn')?.addEventListener('click', detectCustomerLocation);
+
+        const saveWaBtn = document.getElementById('saveWaTargetBtn');
+        const waInput = document.getElementById('waTargetInput');
+        saveWaBtn?.addEventListener('click', () => {
+          if (!waInput) return;
+          const normalized = normalizeWaNumber(waInput.value);
+          try { localStorage.setItem(WA_STORAGE_KEY, normalized); } catch (_) {}
+          syncWaTargetUi();
+          if (feedback) feedback.textContent = `Nomor WhatsApp tujuan disimpan: +${normalized}`;
+        });
+
+        document.getElementById('orderForm')?.addEventListener('submit', (e) => {
+          e.preventDefault();
+          openWhatsAppWithMessage();
+        });
+      } catch (err) {
+        console.error('Initialization error:', err);
+      }
+    });
+  </script>
+</body>
+</html>
